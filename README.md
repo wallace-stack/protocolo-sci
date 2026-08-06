@@ -4,7 +4,7 @@ Landing page de página única sobre treino e nutrição baseados em evidência,
 de IMC que gera recomendações por faixa. Projeto **demonstrativo**: a marca é fictícia e o
 conteúdo é educativo, não prescritivo.
 
-**Demo:** [ver online](https://wallace-stack.github.io/protocolo-sci/) · **Autor:** Wallace Araujo — [The W Systems](https://the-w-system.vercel.app/)
+**Demo:** [ver online](https://wallace-stack.github.io/protocolo-sci/) · **Autor:** Wallace Araujo [The W Systems](https://the-w-system.vercel.app/)
 
 ![Preview da página](docs/preview.png)
 
@@ -17,7 +17,7 @@ que faz o oposto: mostra faixas de referência usadas na literatura de nutriçã
 fisiologia do exercício, deixa explícito de onde vêm os números e reforça que nada substitui
 avaliação profissional.
 
-A calculadora é o centro da página — o visitante entra com peso e altura, recebe a faixa de
+A calculadora é o centro da página o visitante entra com peso e altura, recebe a faixa de
 IMC e vê recomendações gerais de alimentação e treino correspondentes, com o resultado
 anunciado por `aria-live` para leitores de tela. Como o tema toca em peso e déficit calórico,
 o aviso de responsabilidade fica visível junto ao formulário, não só no rodapé, não é um

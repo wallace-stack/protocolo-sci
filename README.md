@@ -25,7 +25,7 @@ tema neutro para todo mundo.
 
 ## Destaques técnicos
 
-- **HTML, CSS e JavaScript puros** — sem framework, sem build, sem dependências de runtime
+- **HTML, CSS e JavaScript puros** sem framework, sem build, sem dependências de runtime
 - **Animações scroll-driven em CSS nativo** (`animation-timeline: view()` e `scroll(root)`),
   com fallback automático via `IntersectionObserver` detectado por `CSS.supports()` a
   página nunca registra um listener de scroll em navegador que já resolve isso sozinho em CSS
@@ -83,7 +83,7 @@ HTML5 · CSS3 (custom properties, scroll-driven animations, `@property`) · Java
 
 ## Licença
 
-MIT — livre para usar como referência.
+MIT livre para usar como referência.
 
 ---
 

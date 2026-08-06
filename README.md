@@ -20,23 +20,23 @@ avaliação profissional.
 A calculadora é o centro da página — o visitante entra com peso e altura, recebe a faixa de
 IMC e vê recomendações gerais de alimentação e treino correspondentes, com o resultado
 anunciado por `aria-live` para leitores de tela. Como o tema toca em peso e déficit calórico,
-o aviso de responsabilidade fica visível junto ao formulário, não só no rodapé — não é um
+o aviso de responsabilidade fica visível junto ao formulário, não só no rodapé, não é um
 tema neutro para todo mundo.
 
 ## Destaques técnicos
 
 - **HTML, CSS e JavaScript puros** — sem framework, sem build, sem dependências de runtime
 - **Animações scroll-driven em CSS nativo** (`animation-timeline: view()` e `scroll(root)`),
-  com fallback automático via `IntersectionObserver` detectado por `CSS.supports()` — a
+  com fallback automático via `IntersectionObserver` detectado por `CSS.supports()` a
   página nunca registra um listener de scroll em navegador que já resolve isso sozinho em CSS
 - **Calculadora de IMC** com faixas da OMS, saída dinâmica e conteúdo adaptado por faixa
 - **Design system em CSS custom properties**, com cores em HSL derivadas de variáveis de matiz
 - **`@property` (CSS Houdini)** para registrar um ângulo animável e desenhar uma borda em
-  conic-gradient girando ao redor do card da calculadora — sem isso o navegador não interpola
+  conic-gradient girando ao redor do card da calculadora sem isso o navegador não interpola
   o custom property, só troca de valor abruptamente
 - **Glassmorphism** com `backdrop-filter`, grid animado de fundo e barra de progresso de leitura
 - **Acessibilidade**: navegação por teclado nos cards expansíveis (`Enter` e `Espaço`),
-  `aria-live` no resultado, foco visível e respeito total a `prefers-reduced-motion` —
+  `aria-live` no resultado, foco visível e respeito total a `prefers-reduced-motion`
   partículas, scanline e transições são desligadas para quem prefere menos movimento
 - **Progressive enhancement**: cada efeito tem caminho de degradação definido, incluindo um
   `<noscript>` que garante conteúdo visível mesmo sem JavaScript
@@ -44,7 +44,7 @@ tema neutro para todo mundo.
 ## Estrutura
 
 ```
-index.html        # página completa — HTML, CSS e JS em arquivo único
+index.html        # página completa HTML, CSS e JS em arquivo único
 docs/preview.png   # screenshot usado no README e como imagem de Open Graph
 ```
 
@@ -88,4 +88,4 @@ MIT — livre para usar como referência.
 ---
 
 Feito por **Wallace Araujo** · [The W Systems](https://the-w-system.vercel.app/)
-Desenvolvedor full-stack — Node.js, NestJS, TypeScript, React, Next.js, PostgreSQL
+Desenvolvedor full-stack Node.js, NestJS, TypeScript, React, Next.js, PostgreSQL
